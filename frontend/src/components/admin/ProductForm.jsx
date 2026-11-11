@@ -51,44 +51,39 @@ export default function ProductForm({
   const [form, setForm] = useState(initialState);
 
 
-  useEffect(() => {
+  
+	useEffect(() => {
+	  if (initialData) {
+		setForm({
+		  ...initialState,
+		  ...initialData,
 
-    if (initialData) {
+		  // Normalizar campos de texto
+		  name: initialData.name ?? "",
+		  slug: initialData.slug ?? "",
+		  description: initialData.description ?? "",
 
-      setForm({
-        ...initialState,
-        ...initialData,
+		  price: initialData.price ?? "",
+		  stock: initialData.stock ?? "",
+		  category_id: initialData.category_id ?? "",
 
-        images: mapExistingImages(
-          initialData.images || [],
-          "/media"
-        ),
+		  images: mapExistingImages(
+			initialData.images || [],
+			"/media"
+		  ),
 
-        category_id:
-          initialData.category_id || "",
+		  tag_ids: Array.isArray(initialData.tag_ids)
+			? initialData.tag_ids.map(Number)
+			: [],
 
-        tag_ids:
-          Array.isArray(initialData.tag_ids)
-            ? initialData.tag_ids.map(Number)
-            : [],
-
-        status:
-          initialData.status || "Disponible",
-
-        featured:
-          Boolean(initialData.featured),
-
-        active:
-          Boolean(initialData.active),
-      });
-
-    } else {
-
-      setForm(initialState);
-	
-	}
-
-  }, [initialData]);
+		  status: initialData.status || "Disponible",
+		  featured: Boolean(initialData.featured),
+		  active: initialData.active ?? true,
+		});
+	  } else {
+		setForm(initialState);
+	  }
+	}, [initialData]);
 
 
   const handleChange = (e) => {
@@ -189,10 +184,10 @@ export default function ProductForm({
         form.name.trim(),
 
       slug:
-        form.slug,
+        (form.slug ?? "").trim(),
 
       description:
-        form.description.trim(),
+		(form.description ?? "").trim(),
 
       price:
         Number(form.price),
