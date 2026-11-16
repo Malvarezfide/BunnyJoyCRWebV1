@@ -167,10 +167,29 @@ function ProductGrid() {
                   replace: true,
                 });
               }}
-              className="absolute right-3 top-1/2 -translate-y-1/2 text-gray-400 hover:text-rose-500 transition"
+              className="
+                absolute right-2 top-1/2 -translate-y-1/2
+                min-h-[40px]
+                px-3
+                flex items-center justify-center gap-1.5
+                rounded-lg
+                border border-rose-300
+                bg-rose-50
+                text-rose-600
+                font-medium text-sm
+                hover:bg-rose-100
+                hover:border-rose-400
+                hover:text-rose-700
+                active:scale-95
+                transition-all duration-200
+                shadow-sm
+                cursor-pointer
+              "
               aria-label="Limpiar búsqueda"
+              title="Limpiar búsqueda"
             >
-              <HiXMark size={20} />
+              <HiXMark size={18} strokeWidth={2.5} />
+              <span>Limpiar</span>
             </button>
           )}
         </div>
