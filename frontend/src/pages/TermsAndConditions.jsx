@@ -35,7 +35,7 @@ function TermsAndConditions() {
           <p>
             Los siguientes Términos y Condiciones regulan
             las consultas, reservaciones, compras, pagos,
-            envíos y demás operaciones comerciales realizadas
+            envíos y demás operaciones realizadas
             a través de los canales oficiales de BunnyJoyCR.
           </p>
 
