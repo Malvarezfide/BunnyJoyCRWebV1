@@ -44,6 +44,15 @@ function Footer() {
                 Productos
               </Link>
             </li>
+			
+			<li>
+              <Link
+                to="/terminos-y-condiciones"
+                className="hover:text-rose-400 transition"
+              >
+                Términos y Condiciones
+              </Link>
+            </li>
 
           </ul>
         </div>

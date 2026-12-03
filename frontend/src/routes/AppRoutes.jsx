@@ -8,8 +8,12 @@ const PublicLayout = lazy(() => import("../layouts/PublicLayout"));
 const Home = lazy(() => import("../pages/Home"));
 const Products = lazy(() => import("../pages/Products"));
 const ProductDetail = lazy(() => import("../pages/ProductDetail"));
+const TermsAndConditions = lazy(
+  () => import("../pages/TermsAndConditions")
+);
 const NotFound = lazy(() => import("../pages/NotFound"));
 
+// Administración
 const Login = lazy(() => import("../pages/admin/Login"));
 const AdminRoutes = lazy(() => import("./AdminRoutes"));
 
@@ -33,6 +37,11 @@ export default function AppRoutes() {
             <Route path="/products" element={<Products />} />
 
             <Route path="/product/:slug" element={<ProductDetail />} />
+			
+			<Route
+              path="/terminos-y-condiciones"
+              element={<TermsAndConditions />}
+            />
 
             <Route path="*" element={<NotFound />} />
 

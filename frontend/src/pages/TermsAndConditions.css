@@ -1,0 +1,337 @@
+
+.terms-page {
+  min-height: 70vh;
+  padding: 56px 20px 80px;
+  background: #fffafb;
+  color: #44403c;
+}
+
+.terms-container {
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+/* Encabezado */
+
+.terms-header {
+  text-align: center;
+  margin-bottom: 42px;
+}
+
+.terms-eyebrow {
+  display: inline-block;
+  color: #be7295;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 3px;
+  margin-bottom: 12px;
+}
+
+.terms-header h1 {
+  color: #854b68;
+  font-size: clamp(30px, 5vw, 44px);
+  font-weight: 800;
+  line-height: 1.2;
+  margin-bottom: 16px;
+}
+
+.terms-header > p {
+  color: #78716c;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.terms-updated {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 8px 16px;
+  border-radius: 30px;
+  background: #fcebf2;
+  color: #965b78;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* Introducción */
+
+.terms-intro {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  padding: 26px;
+  margin-bottom: 32px;
+  background: #fceef4;
+  border: 1px solid #f4dce7;
+  border-radius: 18px;
+}
+
+.terms-intro-icon {
+  flex-shrink: 0;
+  width: 55px;
+  height: 55px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: white;
+  border-radius: 50%;
+  font-size: 27px;
+}
+
+.terms-intro h2 {
+  color: #854b68;
+  font-size: 19px;
+  font-weight: 750;
+  margin-bottom: 10px;
+}
+
+.terms-intro p {
+  color: #78616d;
+  font-size: 14px;
+  line-height: 1.8;
+  margin-bottom: 10px;
+}
+
+.terms-intro p:last-child {
+  margin-bottom: 0;
+}
+
+/* Contenedor de secciones */
+
+.terms-sections {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+/* Tarjetas */
+
+.terms-section {
+  padding: 25px 28px;
+  background: #ffffff;
+  border: 1px solid #f0e7eb;
+  border-radius: 15px;
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+  scroll-margin-top: 25px;
+}
+
+.terms-section:hover {
+  border-color: #e9c5d5;
+  box-shadow: 0 5px 18px rgba(150, 91, 120, 0.06);
+}
+
+/* Títulos de las secciones Markdown */
+
+.terms-section-content h1 {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  color: #854b68;
+  font-size: 18px;
+  font-weight: 750;
+  line-height: 1.4;
+  margin: 0 0 20px;
+}
+
+/* Número visual de sección */
+
+.terms-section-content h1::first-letter {
+  color: #a65f80;
+}
+
+/* Subtítulos internos */
+
+.terms-section-content h3 {
+  color: #965b78;
+  font-size: 15px;
+  font-weight: 800;
+  line-height: 1.5;
+  margin-top: 25px;
+  margin-bottom: 13px;
+  padding-bottom: 9px;
+  border-bottom: 1px solid #f3e4eb;
+}
+
+.terms-section-content h3:first-child {
+  margin-top: 0;
+}
+
+/* Párrafos */
+
+.terms-section-content p {
+  color: #6b625f;
+  font-size: 14px;
+  line-height: 1.9;
+  margin-bottom: 14px;
+}
+
+.terms-section-content p:last-child {
+  margin-bottom: 0;
+}
+
+/* Listas */
+
+.terms-section-content ul {
+  margin: 10px 0 17px;
+  padding-left: 21px;
+}
+
+.terms-section-content li {
+  color: #6b625f;
+  font-size: 14px;
+  line-height: 1.8;
+  padding-left: 4px;
+  margin-bottom: 7px;
+}
+
+.terms-section-content li::marker {
+  color: #be7295;
+}
+
+/* Palabras importantes */
+
+.terms-section-content strong {
+  color: #965b78;
+  font-weight: 750;
+}
+
+/* Bloques destacados */
+
+.terms-section-content blockquote {
+  margin: 18px 0;
+  padding: 15px 18px;
+  background: #fdf2f6;
+  border-left: 3px solid #d99ab5;
+  border-radius: 0 10px 10px 0;
+  color: #78616d;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.terms-section-content blockquote p {
+  color: #78616d;
+  font-size: 13px;
+  line-height: 1.8;
+  margin-bottom: 5px;
+}
+
+.terms-section-content blockquote p:last-child {
+  margin-bottom: 0;
+}
+
+.terms-section-content blockquote strong {
+  color: #854b68;
+}
+
+/* Mensaje final */
+
+.terms-footer-message {
+  text-align: center;
+  margin-top: 35px;
+  padding: 35px 25px;
+  background: #fceef4;
+  border-radius: 18px;
+}
+
+.terms-footer-message > span {
+  font-size: 30px;
+}
+
+.terms-footer-message h2 {
+  margin: 12px 0;
+  color: #854b68;
+  font-size: 22px;
+  font-weight: 800;
+}
+
+.terms-footer-message p {
+  max-width: 550px;
+  margin: 0 auto 18px;
+  color: #78616d;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.terms-footer-message strong {
+  color: #a65f80;
+  font-size: 13px;
+}
+
+/* Responsive */
+
+@media (max-width: 640px) {
+  .terms-page {
+    padding: 38px 15px 55px;
+  }
+
+  .terms-header {
+    margin-bottom: 30px;
+  }
+
+  .terms-header h1 {
+    font-size: 30px;
+  }
+
+  .terms-header > p {
+    font-size: 14px;
+  }
+
+  .terms-intro {
+    align-items: flex-start;
+    padding: 20px;
+    gap: 13px;
+  }
+
+  .terms-intro-icon {
+    width: 43px;
+    height: 43px;
+    font-size: 22px;
+  }
+
+  .terms-intro h2 {
+    font-size: 17px;
+  }
+
+  .terms-intro p {
+    font-size: 13px;
+  }
+
+  .terms-section {
+    padding: 20px 17px;
+  }
+
+  .terms-section-content h1 {
+    font-size: 16px;
+    margin-bottom: 17px;
+  }
+
+  .terms-section-content p,
+  .terms-section-content li {
+    font-size: 13px;
+    line-height: 1.85;
+  }
+
+  .terms-section-content h3 {
+    font-size: 14px;
+    margin-top: 22px;
+  }
+
+  .terms-section-content blockquote {
+    padding: 13px 14px;
+    font-size: 12px;
+  }
+
+  .terms-section-content blockquote p {
+    font-size: 12px;
+  }
+
+  .terms-footer-message {
+    padding: 28px 18px;
+  }
+
+  .terms-footer-message h2 {
+    font-size: 20px;
+  }
+}
